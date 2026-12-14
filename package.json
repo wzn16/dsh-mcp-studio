@@ -1,6 +1,6 @@
 {
   "name": "dsh-mcp-studio",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "type": "module",
   "icon": "icon.svg",
@@ -33,7 +33,7 @@
     "url": "https://github.com/wzn16/dsh-mcp-studio/issues"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.2 <0.3.0-0"
+    "dsh": ">=0.2.2-rc.2 <0.4.0-0"
   },
   "exports": {
     ".": "./index.js",

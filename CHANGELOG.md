@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1 — 2026-12-14
+
+- `engines.dsh` 上界由 `<0.3.0-0` 放到 `<0.4.0-0`，允许在 DSH 0.3.x（含 0.3.0-rc.1）上安装与加载。
+  0.3.0 线的两项硬变更已自查：客户端走共享模块表取 `react` / `react/jsx-runtime`，
+  没有自带 React 18 副本，也没有使用 React 19 移除的 API（`findDOMNode`、`ReactDOM.render`、
+  字符串 ref、函数组件 `defaultProps`）。运行时仍以 0.3.0-rc.1 实测为准。
+
 ## 1.1.0 — 2026-11-16
 
 - Renamed the plugin and repository from `dsh-mcp-console` to `dsh-mcp-studio`. The registry already had an
